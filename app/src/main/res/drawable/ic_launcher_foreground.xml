@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield outer contour -->
+    <path
+        android:fillColor="#E0F7FA"
+        android:pathData="M54,24L31,34.2v17.3c0,14.5 9.8,28 23,31.5c13.2,-3.5 23,-17 23,-31.5V34.2L54,24z" />
+    <!-- Inner teal core -->
+    <path
+        android:fillColor="#0E3B43"
+        android:pathData="M54,29.5L36,37.5v14c0,11.6 7.7,22.4 18,25.5c10.3,-3.1 18,-13.9 18,-25.5v-14L54,29.5z" />
+    <!-- Calm pulse / sound wave bar -->
+    <path
+        android:fillColor="#4DD0E1"
+        android:pathData="M43,53a2.5,2.5 0,0 1,5 0v4a2.5,2.5 0,0 1,-5 0z" />
+    <path
+        android:fillColor="#80DEEA"
+        android:pathData="M51.5,45a2.5,2.5 0,0 1,5 0v18a2.5,2.5 0,0 1,-5 0z" />
+    <path
+        android:fillColor="#4DD0E1"
+        android:pathData="M60,49a2.5,2.5 0,0 1,5 0v10a2.5,2.5 0,0 1,-5 0z" />
+    <!-- Diagonal mute-slash accent across bottom right of shield -->
+    <path
+        android:fillColor="#FF8A65"
+        android:pathData="M62.5,63.5a3,3 0,1 0,6 0a3,3 0,1 0,-6 0z" />
+</vector>
